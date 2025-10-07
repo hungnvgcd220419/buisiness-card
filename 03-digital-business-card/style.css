@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    width: 600px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    margin: 50px;
+    padding: 50px 30px;
+    box-sizing: border-box;
+    gap: 20px;
+    font-family: sans-serif;
+    border-bottom: 10px solid plum;
+    border-top: 2px solid plum;
+    border-left: 2px solid plum;
+    border-right: 2px solid plum;
+    /* margin: 20px auto; */
+}
+
+.card__avatar{
+    width: 150px;
+    border: 1px solid rgb(137, 137, 240);
+}
+
+.card__colum--right{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: azure;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+
+.card__name{
+    font-size: 1,25rem;
+}
+
+.card__label{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.card__label p{
+    font-size: 1rem;
+    background-color: rgb(204, 226, 233);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.card__hometown{
+    font-size: 1,05rem;
+}
